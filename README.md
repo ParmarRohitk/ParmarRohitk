@@ -1,5 +1,5 @@
 <h1>Hey there! 👋</h1>
-<h2>Full Stack Developer | Freelancer</h2>
+<h2>Full Stack Developer • UI/UX Designer • AI Solutions Builder | Freelancer</h2>
 
 <p>
 Welcome to my GitHub profile! I'm <b>Parmar Rohit K.</b>, a passionate and dedicated 
