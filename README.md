@@ -53,7 +53,8 @@ Each repository reflects my dedication to clean, maintainable, and modern code.
 - [Instagram](https://www.instagram.com/_prk_design_/)  
 - [YouTube](https://www.youtube.com/@prkdesign)  
 - 👉 Visit My Portfolio: [PRK Portfolio](https://parmarrohitk-in.vercel.app/)
-   [PRK](https://prk.vercel.app)  
+   [PRK](https://prk.vercel.app)
+- [qravtar](https://gravatar.com/parmarrohitk01)
 
 <p>
 Let’s collaborate and create impactful software that makes a real difference!  
